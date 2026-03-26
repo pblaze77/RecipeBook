@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <item
+            android:id="@+id/action_sort_az"
+            android:icon="@drawable/baseline_swap_vert_24"
+            android:title="Sort A-Z"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/action_sort_za"
+            android:icon="@drawable/ic_sort_default"
+            android:title="Sort Z-A"
+            app:showAsAction="never" />
+
+</menu>
